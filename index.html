@@ -8,25 +8,17 @@
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="site-header__container container">
-      <a href="#home" class="site-header__logo">NovaForma</a>
+  <header class="header">
+    <div class="header__container container">
+      <a href="#home" class="header__logo">NovaForma</a>
 
-      <input 
-        type="checkbox" 
-        id="menu-toggle" 
-        class="site-header__toggle"
-      >
+      <input type="checkbox" id="menu-toggle" class="header__checkbox">
 
-      <label 
-        for="menu-toggle" 
-        class="site-header__menu-button" 
-        aria-label="Abrir menu"
-      >
+      <label for="menu-toggle" class="header__button" aria-label="Abrir menu">
         ☰
       </label>
 
-      <nav class="nav" aria-label="Menu principal">
+      <nav class="nav">
         <a href="#home" class="nav__link">Home</a>
         <a href="#sobre" class="nav__link">Sobre Nós</a>
         <a href="#servicos" class="nav__link">Serviços</a>
@@ -43,7 +35,7 @@
         <div class="hero__content">
           <h1 class="hero__title">Transformamos ideias em experiências digitais</h1>
 
-          <p class="hero__text">
+          <p class="hero__description">
             Somos uma agência criativa especializada em design, tecnologia e identidade visual
             para marcas que querem se destacar no mercado.
           </p>
@@ -53,7 +45,7 @@
           </a>
         </div>
 
-        <div class="hero__image-box">
+        <div class="hero__image-area">
           <img 
             src="imagens/banner.jpg"
             alt="Equipe criativa trabalhando em projetos digitais"
@@ -67,32 +59,26 @@
       <div class="container">
         <h2 class="section__title">Sobre Nós</h2>
 
-        <p class="section__text">
+        <p class="section__description">
           A NovaForma é uma agência fictícia focada em soluções criativas para empresas modernas.
           Nosso objetivo é unir estratégia, estética e tecnologia para criar marcas fortes,
           sites funcionais e campanhas visuais impactantes.
         </p>
 
         <div class="cards cards--values">
-          <article class="card card--value">
+          <article class="card">
             <h3 class="card__title">Inovação</h3>
-            <p class="card__text">
-              Buscamos soluções atuais e criativas para cada projeto.
-            </p>
+            <p class="card__text">Buscamos soluções atuais e criativas para cada projeto.</p>
           </article>
 
-          <article class="card card--value">
+          <article class="card">
             <h3 class="card__title">Qualidade</h3>
-            <p class="card__text">
-              Trabalhamos com atenção aos detalhes e foco em resultados.
-            </p>
+            <p class="card__text">Trabalhamos com atenção aos detalhes e foco em resultados.</p>
           </article>
 
-          <article class="card card--value">
+          <article class="card">
             <h3 class="card__title">Parceria</h3>
-            <p class="card__text">
-              Valorizamos a comunicação clara com nossos clientes.
-            </p>
+            <p class="card__text">Valorizamos a comunicação clara com nossos clientes.</p>
           </article>
         </div>
       </div>
@@ -102,7 +88,7 @@
       <div class="container">
         <h2 class="section__title">Serviços</h2>
 
-        <div class="services-grid">
+        <div class="services">
           <article class="card card--service">
             <h3 class="card__title">Design Gráfico</h3>
             <p class="card__text">
@@ -158,7 +144,6 @@
               “A NovaForma transformou completamente a identidade visual da nossa empresa.
               O resultado ficou profissional e moderno.”
             </p>
-
             <h3 class="testimonial__name">Mariana Lopes</h3>
             <p class="testimonial__role">CEO da Loja Viva</p>
           </article>
@@ -168,7 +153,6 @@
               “Nosso site ficou rápido, bonito e funciona perfeitamente no celular.
               Recomendo muito o trabalho da agência.”
             </p>
-
             <h3 class="testimonial__name">Carlos Mendes</h3>
             <p class="testimonial__role">Fundador da TechMais</p>
           </article>
@@ -177,7 +161,6 @@
             <p class="testimonial__text">
               “Equipe criativa, organizada e comprometida. Entregaram tudo dentro do prazo.”
             </p>
-
             <h3 class="testimonial__name">Ana Ribeiro</h3>
             <p class="testimonial__role">Diretora da Studio Fit</p>
           </article>
@@ -253,9 +236,9 @@
 
   </main>
 
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="container">
-      <p class="site-footer__text">
+      <p class="footer__text">
         &copy; 2026 NovaForma Agência Criativa. Todos os direitos reservados.
       </p>
     </div>

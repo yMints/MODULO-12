@@ -9,8 +9,8 @@
 
   --color-dark: #111827;
   --color-dark-secondary: #0f172a;
-  --color-text: #222;
-  --color-muted: #555;
+  --color-text: #222222;
+  --color-muted: #555555;
   --color-light: #ffffff;
   --color-background: #f7f8fc;
   --color-background-blue: #e0f2fe;
@@ -18,26 +18,26 @@
 
   --font-main: Arial, Helvetica, sans-serif;
 
-  --space-xs: 0.5rem;
-  --space-sm: 0.8rem;
-  --space-md: 1rem;
-  --space-lg: 1.5rem;
-  --space-xl: 2rem;
-  --space-xxl: 3rem;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.8rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-xxl: 3rem;
 
   --radius-sm: 0.5rem;
   --radius-md: 1rem;
   --radius-lg: 1.5rem;
   --radius-pill: 2rem;
 
-  --shadow-sm: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
-  --shadow-lg: 0 1rem 2rem rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+  --shadow-image: 0 1rem 2rem rgba(0, 0, 0, 0.3);
 
   --container-width: 1120px;
 }
 
 /* ==============================
-   2. Reset e estilos base
+   2. Reset e base
 ================================= */
 
 * {
@@ -88,10 +88,10 @@ a {
   text-align: center;
 }
 
-.section__text {
+.section__description {
   max-width: 55rem;
   margin-inline: auto;
-  margin-bottom: var(--space-xl);
+  margin-bottom: var(--spacing-xl);
   font-size: 1.05rem;
   text-align: center;
 }
@@ -119,7 +119,7 @@ a {
 
 .button--form {
   width: 100%;
-  margin-top: var(--space-md);
+  margin-top: var(--spacing-md);
   background-color: var(--color-primary-dark);
   color: var(--color-light);
 }
@@ -130,21 +130,21 @@ a {
 
 .cards {
   display: flex;
-  gap: var(--space-lg);
   flex-wrap: wrap;
+  gap: var(--spacing-lg);
 }
 
 .card {
   flex: 1 1 15rem;
-  padding: var(--space-lg);
+  padding: var(--spacing-lg);
   background-color: var(--color-light);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
   text-align: center;
 }
 
 .card--service {
-  padding: var(--space-xl);
+  padding: var(--spacing-xl);
   text-align: left;
   transition: 0.3s;
 }
@@ -154,7 +154,7 @@ a {
 }
 
 .card__title {
-  margin-bottom: var(--space-xs);
+  margin-bottom: var(--spacing-xs);
   color: var(--color-primary-dark);
 }
 
@@ -166,32 +166,31 @@ a {
    4. Cabeçalho e navegação
 ================================= */
 
-.site-header {
+.header {
   position: sticky;
   top: 0;
   z-index: 10;
   background-color: var(--color-dark);
-  color: var(--color-light);
 }
 
-.site-header__container {
+.header__container {
   min-height: 10vh;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-.site-header__logo {
+.header__logo {
   color: var(--color-primary);
   font-size: 1.6rem;
   font-weight: 700;
 }
 
-.site-header__toggle {
+.header__checkbox {
   display: none;
 }
 
-.site-header__menu-button {
+.header__button {
   display: none;
   color: var(--color-light);
   font-size: 2rem;
@@ -201,7 +200,7 @@ a {
 .nav {
   display: flex;
   align-items: center;
-  gap: var(--space-xl);
+  gap: var(--spacing-xl);
 }
 
 .nav__link {
@@ -215,7 +214,7 @@ a {
 }
 
 /* ==============================
-   5. Seção Home
+   5. Hero / Home
 ================================= */
 
 .hero {
@@ -229,7 +228,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-xxl);
+  gap: var(--spacing-xxl);
   padding-block: 4rem;
 }
 
@@ -238,48 +237,48 @@ a {
 }
 
 .hero__title {
-  margin-bottom: var(--space-lg);
+  margin-bottom: var(--spacing-lg);
   font-size: clamp(2rem, 5vw, 4rem);
   line-height: 1.1;
 }
 
-.hero__text {
+.hero__description {
   max-width: 38rem;
-  margin-bottom: var(--space-xl);
+  margin-bottom: var(--spacing-xl);
   color: #dbeafe;
   font-size: 1.1rem;
 }
 
-.hero__image-box {
+.hero__image-area {
   flex: 1;
 }
 
 .hero__image {
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-image);
 }
 
 /* ==============================
-   6. Seção Sobre
+   6. Sobre
 ================================= */
 
 .cards--values {
   justify-content: center;
-  margin-top: var(--space-xl);
+  margin-top: var(--spacing-xl);
 }
 
 /* ==============================
-   7. Seção Serviços
+   7. Serviços
 ================================= */
 
-.services-grid {
+.services {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-  gap: var(--space-lg);
+  gap: var(--spacing-lg);
 }
 
 /* ==============================
-   8. Seção Depoimentos
+   8. Depoimentos
 ================================= */
 
 .section--testimonials {
@@ -292,14 +291,14 @@ a {
 
 .testimonial {
   flex: 1 1 18rem;
-  padding: var(--space-xl);
+  padding: var(--spacing-xl);
   background-color: var(--color-light);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
 }
 
 .testimonial__text {
-  margin-bottom: var(--space-md);
+  margin-bottom: var(--spacing-md);
   font-style: italic;
 }
 
@@ -314,47 +313,47 @@ a {
 }
 
 /* ==============================
-   9. Seção Contato
+   9. Contato
 ================================= */
 
 .contact {
   display: flex;
   align-items: flex-start;
-  gap: var(--space-xxl);
+  gap: var(--spacing-xxl);
 }
 
 .contact__info {
   flex: 1;
-  padding: var(--space-xl);
+  padding: var(--spacing-xl);
   background-color: var(--color-dark);
   color: var(--color-light);
   border-radius: var(--radius-md);
 }
 
 .contact__title {
-  margin-bottom: var(--space-md);
+  margin-bottom: var(--spacing-md);
   color: var(--color-primary);
 }
 
 .contact__text {
-  margin-bottom: var(--space-xs);
+  margin-bottom: var(--spacing-xs);
 }
 
 .form {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: var(--space-sm);
-  padding: var(--space-xl);
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xl);
   background-color: var(--color-light);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
 }
 
 .form__group {
   display: flex;
   flex-direction: column;
-  gap: var(--space-xs);
+  gap: var(--spacing-xs);
 }
 
 .form__label {
@@ -382,14 +381,14 @@ a {
    10. Rodapé
 ================================= */
 
-.site-footer {
-  padding-block: var(--space-lg);
+.footer {
+  padding-block: var(--spacing-lg);
   background-color: var(--color-dark);
   color: var(--color-light);
   text-align: center;
 }
 
-.site-footer__text {
+.footer__text {
   font-size: 0.95rem;
 }
 
@@ -403,7 +402,7 @@ a {
     text-align: center;
   }
 
-  .hero__text {
+  .hero__description {
     margin-inline: auto;
   }
 
@@ -418,7 +417,7 @@ a {
 }
 
 @media (max-width: 700px) {
-  .site-header__menu-button {
+  .header__button {
     display: block;
   }
 
@@ -430,12 +429,12 @@ a {
     display: none;
     flex-direction: column;
     align-items: center;
-    gap: var(--space-md);
-    padding-block: var(--space-lg);
+    gap: var(--spacing-md);
+    padding-block: var(--spacing-lg);
     background-color: var(--color-dark);
   }
 
-  .site-header__toggle:checked ~ .nav {
+  .header__checkbox:checked ~ .nav {
     display: flex;
   }
 
@@ -457,7 +456,7 @@ a {
     width: min(90%, var(--container-width));
   }
 
-  .services-grid {
+  .services {
     grid-template-columns: 1fr;
   }
 
