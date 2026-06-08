@@ -1,0 +1,467 @@
+/* ==============================
+   1. Variáveis globais
+================================= */
+
+:root {
+  --color-primary: #38bdf8;
+  --color-primary-dark: #0ea5e9;
+  --color-primary-hover: #0284c7;
+
+  --color-dark: #111827;
+  --color-dark-secondary: #0f172a;
+  --color-text: #222;
+  --color-muted: #555;
+  --color-light: #ffffff;
+  --color-background: #f7f8fc;
+  --color-background-blue: #e0f2fe;
+  --color-border: #cbd5e1;
+
+  --font-main: Arial, Helvetica, sans-serif;
+
+  --space-xs: 0.5rem;
+  --space-sm: 0.8rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-xxl: 3rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 2rem;
+
+  --shadow-sm: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 1rem 2rem rgba(0, 0, 0, 0.3);
+
+  --container-width: 1120px;
+}
+
+/* ==============================
+   2. Reset e estilos base
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ==============================
+   3. Classes reutilizáveis
+================================= */
+
+.container {
+  width: min(88%, var(--container-width));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: 5rem;
+}
+
+.section__title {
+  margin-bottom: 2.5rem;
+  color: var(--color-dark);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  text-align: center;
+}
+
+.section__text {
+  max-width: 55rem;
+  margin-inline: auto;
+  margin-bottom: var(--space-xl);
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 0.9rem 1.6rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button--primary {
+  background-color: var(--color-primary);
+  color: var(--color-dark-secondary);
+}
+
+.button--primary:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-0.2rem);
+}
+
+.button--form {
+  width: 100%;
+  margin-top: var(--space-md);
+  background-color: var(--color-primary-dark);
+  color: var(--color-light);
+}
+
+.button--form:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.cards {
+  display: flex;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 15rem;
+  padding: var(--space-lg);
+  background-color: var(--color-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.card--service {
+  padding: var(--space-xl);
+  text-align: left;
+  transition: 0.3s;
+}
+
+.card--service:hover {
+  transform: translateY(-0.4rem);
+}
+
+.card__title {
+  margin-bottom: var(--space-xs);
+  color: var(--color-primary-dark);
+}
+
+.card__text {
+  color: var(--color-text);
+}
+
+/* ==============================
+   4. Cabeçalho e navegação
+================================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-dark);
+  color: var(--color-light);
+}
+
+.site-header__container {
+  min-height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header__logo {
+  color: var(--color-primary);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.site-header__toggle {
+  display: none;
+}
+
+.site-header__menu-button {
+  display: none;
+  color: var(--color-light);
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.nav__link {
+  color: var(--color-light);
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.nav__link:hover {
+  color: var(--color-primary);
+}
+
+/* ==============================
+   5. Seção Home
+================================= */
+
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(135deg, var(--color-dark-secondary), #1e293b);
+  color: var(--color-light);
+}
+
+.hero__container {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xxl);
+  padding-block: 4rem;
+}
+
+.hero__content {
+  flex: 1;
+}
+
+.hero__title {
+  margin-bottom: var(--space-lg);
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.hero__text {
+  max-width: 38rem;
+  margin-bottom: var(--space-xl);
+  color: #dbeafe;
+  font-size: 1.1rem;
+}
+
+.hero__image-box {
+  flex: 1;
+}
+
+.hero__image {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ==============================
+   6. Seção Sobre
+================================= */
+
+.cards--values {
+  justify-content: center;
+  margin-top: var(--space-xl);
+}
+
+/* ==============================
+   7. Seção Serviços
+================================= */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: var(--space-lg);
+}
+
+/* ==============================
+   8. Seção Depoimentos
+================================= */
+
+.section--testimonials {
+  background-color: var(--color-background-blue);
+}
+
+.cards--testimonials {
+  justify-content: center;
+}
+
+.testimonial {
+  flex: 1 1 18rem;
+  padding: var(--space-xl);
+  background-color: var(--color-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial__text {
+  margin-bottom: var(--space-md);
+  font-style: italic;
+}
+
+.testimonial__name {
+  color: var(--color-dark);
+  font-size: 1rem;
+}
+
+.testimonial__role {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+/* ==============================
+   9. Seção Contato
+================================= */
+
+.contact {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xxl);
+}
+
+.contact__info {
+  flex: 1;
+  padding: var(--space-xl);
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  border-radius: var(--radius-md);
+}
+
+.contact__title {
+  margin-bottom: var(--space-md);
+  color: var(--color-primary);
+}
+
+.contact__text {
+  margin-bottom: var(--space-xs);
+}
+
+.form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-xl);
+  background-color: var(--color-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.form__label {
+  font-weight: 700;
+}
+
+.form__field {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem;
+  font: inherit;
+}
+
+.form__field:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.form__field--textarea {
+  resize: vertical;
+}
+
+/* ==============================
+   10. Rodapé
+================================= */
+
+.site-footer {
+  padding-block: var(--space-lg);
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  text-align: center;
+}
+
+.site-footer__text {
+  font-size: 0.95rem;
+}
+
+/* ==============================
+   11. Responsividade
+================================= */
+
+@media (max-width: 900px) {
+  .hero__container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero__text {
+    margin-inline: auto;
+  }
+
+  .contact {
+    flex-direction: column;
+  }
+
+  .contact__info,
+  .form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-header__menu-button {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 10vh;
+    right: 0;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    padding-block: var(--space-lg);
+    background-color: var(--color-dark);
+  }
+
+  .site-header__toggle:checked ~ .nav {
+    display: flex;
+  }
+
+  .section {
+    padding-block: 4rem;
+  }
+
+  .hero__container {
+    padding-block: 4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+
+  .container {
+    width: min(90%, var(--container-width));
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+}
